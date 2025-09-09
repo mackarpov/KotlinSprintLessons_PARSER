@@ -12,6 +12,5 @@ fun main() {
 
     val newsHeadLines: Elements = doc.select(".sc-2aegk7-2")
     println(newsHeadLines)
-
 }
 
